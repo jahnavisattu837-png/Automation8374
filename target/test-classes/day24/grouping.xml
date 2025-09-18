@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="grouping suite">
+
+	<test name="grouping tests">
+	   
+	    <groups>
+	       
+	       <run>
+	            <include name="functional"></include> 
+	           <!-- <exclude name="sanity"></exclude> this is called comment lines in xml file and this exclude is used to exclude the group name which we dont we exlute so if any method is having both names then we can skip that methods-->  
+	            
+	            
+	         </run>
+	    
+	      </groups>
+
+		<classes>
+			<class name="day24.LoginTests"></class>
+			<class name="day24.signUpMethods"></class>
+			<class name="day24.PaymentMethod"></class>
+
+		</classes>
+
+	</test>
+
+</suite>
